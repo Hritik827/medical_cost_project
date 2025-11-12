@@ -1,0 +1,21 @@
+{
+  "raw_feature_order": [
+    "age",
+    "sex",
+    "bmi",
+    "children",
+    "smoker",
+    "region"
+  ],
+  "numeric": [
+    "age",
+    "bmi",
+    "children"
+  ],
+  "categorical": [
+    "sex",
+    "smoker",
+    "region"
+  ],
+  "target": "charges"
+}
